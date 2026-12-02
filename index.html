@@ -9,87 +9,100 @@
   <meta property="og:description" content="Mahasiswa Teknik Informatika, Fullstack Web & Cloud.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="glow g1"></div><div class="glow g2"></div>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
 
   <header class="nav">
-    <a href="#home" class="logo">AD.</a>
-    <nav>
+    <a href="#home" class="logo"><span>&lt;</span>AD<span>/&gt;</span></a>
+    <nav id="menu">
       <a href="#about">Tentang</a>
       <a href="#journey">Perjalanan</a>
       <a href="#projects">Proyek</a>
       <a href="#skills">Skill</a>
       <a href="#certificates">Sertifikat</a>
       <a href="#contact">Kontak</a>
-      <button id="theme-toggle" aria-label="Ganti tema">☀️</button>
     </nav>
+    <button id="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">☰</button>
   </header>
 
   <main>
     <section id="home" class="hero">
-      <div class="hero-text">
-        <p class="hello">Halo, saya</p>
-        <h1>Arjuanda<br>Denniansyah</h1>
-        <p class="role">Mahasiswa Informatika yang membangun <span id="typed" class="typed"></span><span class="caret"></span></p>
-        <div class="cta">
-          <a href="#projects" class="btn primary">Lihat proyek</a>
-          <a href="#contact" class="btn ghost">Hubungi saya</a>
+      <h1 class="mega glitch" data-text="PORTOFOLIO" aria-label="Portofolio">PORTOFOLIO</h1>
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h2 class="name">Arjuanda<br>Denniansyah</h2>
+          <p class="role">Mahasiswa Informatika yang membangun <span id="typed" class="typed"></span><span class="caret"></span></p>
+          <div class="cta">
+            <a href="#projects" class="btn primary">Lihat proyek</a>
+            <a href="#contact" class="btn ghost">Hubungi saya</a>
+          </div>
+        </div>
+        <div class="photo-wrap tilt">
+          <div class="photo">
+            <img src="assets/deni-hutan.jpg" alt="Foto Arjuanda Denniansyah" onerror="this.remove()">
+            <span class="initials">AD</span>
+          </div>
         </div>
       </div>
-      <div class="photo-wrap">
-        <div class="photo">
-          <img src="assets/deni.jpeg" alt="Foto Arjuanda Denniansyah" onerror="this.remove()">
-          <span class="initials">AD</span>
-        </div>
-      </div>
+      <a href="#about" class="scroll-hint" aria-label="Gulir ke bawah">scroll ↓</a>
     </section>
 
     <section id="about" class="section">
-      <h2>Tentang saya</h2>
+      <p class="idx">01</p>
+      <h2 class="big reveal">ABOUT ME</h2>
       <div class="about">
-        <p>Saya mahasiswa Teknik Informatika di Universitas Muhammadiyah Jakarta, berasal dari Tarakan, Kalimantan Utara. Saya suka mengubah ide menjadi produk yang berguna, dan saat ini sedang mendalami Fullstack Web serta layanan cloud.</p>
-        <ul class="facts">
+        <img class="about-photo reveal" src="assets/deni.jpeg" alt="Arjuanda Denniansyah berjas" onerror="this.remove()">
+        <ul class="facts reveal">
           <li><b>Kampus</b>Universitas Muhammadiyah Jakarta</li>
           <li><b>Asal</b>Tarakan, Kalimantan Utara</li>
           <li><b>Fokus</b>Fullstack Web, Cloud</li>
           <li><b>Bahasa</b>Indonesia, Inggris, Turki</li>
         </ul>
+        <p class="lead reveal">Saya mahasiswa Teknik Informatika di Universitas Muhammadiyah Jakarta, berasal dari Tarakan, Kalimantan Utara. Saya suka mengubah ide menjadi produk yang berguna, dan saat ini sedang mendalami Fullstack Web serta layanan cloud.</p>
       </div>
     </section>
 
     <section id="journey" class="section">
-      <h2>Pendidikan &amp; organisasi</h2>
+      <p class="idx">02</p>
+      <h2 class="big reveal">EDUCATION</h2>
       <div class="journey">
-        <div>
+        <div class="reveal">
           <h3 class="col-title">Pendidikan</h3>
           <ol class="timeline">
-            <li><b>Universitas Muhammadiyah Jakarta</b><span> S1 Teknik Informatika, saat ini</span></li>
-            <li><b>Karabuk University, Turki</b><span> Pernah berkuliah di sini</span></li>
-            <li><b>SMA UICCI Sulaimaniyah</b><span> Sekolah menengah atas</span></li>
-            <li><b>SMP Tahfiz Quran Hasbul Arifin</b><span> Sekolah menengah pertama</span></li>
-            <li><b>SD 020 Tarakan</b><span> Sekolah dasar, Tarakan</span></li>
+            <li><b>Universitas Muhammadiyah Jakarta</b><span>S1 Teknik Informatika, saat ini</span></li>
+            <li><b>Karabuk University, Turki</b><span>Pernah berkuliah di sini</span></li>
+            <li><b>SMA UICCI Sulaimaniyah</b><span>Sekolah menengah atas</span></li>
+            <li><b>SMP Tahfiz Quran Hasbul Arifin</b><span>Sekolah menengah pertama</span></li>
+            <li><b>SD 020 Tarakan</b><span>Sekolah dasar, Tarakan</span></li>
           </ol>
         </div>
-        <div>
+        <div class="reveal">
+          <h3 class="col-title">Pengalaman</h3>
+          <ol class="timeline">
+            <li><b>News, Paljie Kreativ</b><span>Analisis berita &amp; pembuatan video, saat ini · <a href="https://instagram.com/paljiekreativ" target="_blank" rel="noopener" class="inline-link">@paljiekreativ ↗</a></span></li>
+            <li><b>Pendiri, Warkop Kandecu</b><span>Membangun &amp; mengelola usaha warung kopi, 2024–2026 · <a href="https://instagram.com/warkopkandecu" target="_blank" rel="noopener" class="inline-link">@warkopkandecu ↗</a></span></li>
+          </ol>
           <h3 class="col-title">Organisasi</h3>
           <ol class="timeline">
-            <li><b>Ketua Bidang EKW, IMM</b><span> Ikatan Mahasiswa Muhammadiyah</span></li>
-            <li><b>PPI Karabuk</b><span> Perhimpunan Pelajar Indonesia di Karabuk, Turki</span></li>
+            <li><b>Ketua Bidang EKW, IMM</b><span>Ikatan Mahasiswa Muhammadiyah</span></li>
+            <li><b>PPI Karabuk</b><span>Perhimpunan Pelajar Indonesia di Karabuk, Turki</span></li>
           </ol>
         </div>
       </div>
     </section>
 
     <section id="projects" class="section">
-      <h2>Proyek pilihan</h2>
+      <p class="idx">03</p>
+      <h2 class="big reveal">PROJECTS</h2>
       <div class="cards">
-        <article class="card">
+        <article class="card tilt reveal">
           <div class="thumb">
             <img src="assets/projects/bookstore.jpg" alt="Tampilan aplikasi Book Store" onerror="this.remove()">
-            <span>Book Store</span>
+            <span>&lt;BookStore /&gt;</span>
           </div>
           <div class="card-body">
             <h3>Aplikasi Book Store</h3>
@@ -100,49 +113,110 @@
             </div>
           </div>
         </article>
+        <article class="card tilt reveal">
+          <div class="thumb"><span>&lt;TKAdinda /&gt;</span></div>
+          <div class="card-body">
+            <h3>Sistem Informasi TK Adinda</h3>
+            <p>Website sekolah dengan panel admin: profil &amp; visi-misi, berita, galeri, data guru dan siswa, serta pendaftaran siswa baru secara online.</p>
+            <div class="tags"><span>Laravel 12</span><span>Blade</span><span>Tailwind</span><span>MySQL</span></div>
+          </div>
+        </article>
+        <article class="card tilt reveal">
+          <div class="thumb"><span>&lt;BookSales /&gt;</span></div>
+          <div class="card-body">
+            <h3>BookSales: Fullstack Toko Buku</h3>
+            <p>REST API dengan autentikasi JWT dan role admin/customer untuk buku, genre, penulis, dan transaksi, plus frontend React dengan dashboard admin &amp; user.</p>
+            <div class="tags"><span>Laravel</span><span>JWT</span><span>React</span><span>Vite</span><span>Axios</span></div>
+            <div class="links">
+              <a href="https://github.com/adenniansyah/booksales-api-laravel" target="_blank" rel="noopener">Kode API ↗</a>
+              <a href="https://github.com/adenniansyah/booksales-frontend" target="_blank" rel="noopener">Kode frontend ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="card tilt reveal">
+          <div class="thumb"><span>&lt;VESHub /&gt;</span></div>
+          <div class="card-body">
+            <h3>VESHub: API Komunitas Esports</h3>
+            <p>Backend REST API untuk komunitas esports kampus: berita, event &amp; turnamen, merchandise, pesanan, validasi pembayaran dan anggota (Admin/Member). Proyek tim.</p>
+            <div class="tags"><span>Laravel 12</span><span>Sanctum</span><span>REST API</span><span>MySQL</span><span>Postman</span></div>
+          </div>
+        </article>
       </div>
     </section>
 
     <section id="skills" class="section">
-      <h2>Skill</h2>
-      <div class="skills">
-        <div class="skill-group"><h3>Frontend</h3>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></div>
-        <div class="skill-group"><h3>Backend</h3>
-          <div class="tags"><span>Node.js</span><span>PHP</span><span>MySQL</span></div></div>
-        <div class="skill-group"><h3>Cloud</h3>
-          <div class="tags"><span>Alibaba Cloud</span><span>OSS</span></div></div>
-        <div class="skill-group"><h3>Tools</h3>
-          <div class="tags"><span>Git</span><span>Figma</span><span>VS Code</span></div></div>
+      <p class="idx">04</p>
+      <h2 class="big reveal">TECH STACK</h2>
+      <div class="skills-wrap">
+        <div class="sphere" id="sphere" aria-hidden="true"></div>
+        <div class="skills">
+          <div class="skill-group reveal"><h3>Frontend</h3>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></div>
+          <div class="skill-group reveal"><h3>Backend</h3>
+            <div class="tags"><span>Node.js</span><span>PHP</span><span>MySQL</span></div></div>
+          <div class="skill-group reveal"><h3>Cloud</h3>
+            <div class="tags"><span>Alibaba Cloud</span><span>OSS</span></div></div>
+          <div class="skill-group reveal"><h3>Tools</h3>
+            <div class="tags"><span>Git</span><span>Figma</span><span>VS Code</span></div></div>
+          <div class="skill-group wide reveal"><h3>Soft Skill</h3>
+            <div class="tags soft">
+              <span title="Ketua Bidang EKW, IMM">Kepemimpinan</span>
+              <span title="Proyek tim VESHub dan PKM Gagasan Futuristik">Kerja Tim</span>
+              <span title="Indonesia, Inggris, Turki (B1)">Komunikasi Multibahasa</span>
+              <span title="Kuliah di Karabuk University dan aktif di PPI Karabuk">Adaptasi Lintas Budaya</span>
+              <span title="Analisis berita &amp; pembuatan video di Paljie Kreativ">Analisis &amp; Storytelling</span>
+              <span title="Mendirikan dan menjalankan Warkop Kandecu 2024–2026">Kewirausahaan</span>
+              <span title="Kuliah sambil berorganisasi, bekerja, dan menjalankan usaha">Manajemen Waktu</span>
+              <span title="Sertifikasi cloud dan AI di luar kurikulum">Belajar Mandiri</span>
+            </div></div>
+        </div>
       </div>
     </section>
 
     <section id="certificates" class="section">
-      <h2>Sertifikat</h2>
+      <p class="idx">05</p>
+      <h2 class="big reveal">CERTIFICATES</h2>
       <div class="cert-grid">
-        <a href="assets/sertifikat/sertifikat-oss.jpg" target="_blank" rel="noopener" class="cert">
-          <div class="cert-img"><img src="assets/sertifikat/sertifikat-oss.jpg" alt="Sertifikat OSS Fundamentals dari Alibaba Cloud" onerror="this.remove()"></div>
+        <a href="assets/sertifikat/sertifikat-oss.jpg" target="_blank" rel="noopener" class="cert tilt reveal">
+          <div class="cert-img"><img src="assets/sertifikat/sertifikat-oss.jpg" alt="Sertifikat OSS Fundamentals dari Alibaba Cloud" loading="lazy" onerror="this.remove()"></div>
           <p>Belajar OSS (Object Storage Service)<span>Alibaba Cloud, 2026</span></p>
         </a>
-        <a href="assets/sertifikat/sertifikat-pkm.jpg" target="_blank" rel="noopener" class="cert">
-          <div class="cert-img"><img src="assets/sertifikat/sertifikat-pkm.jpg" alt="Sertifikat Gagasan Futuristik IMBELMAWA" onerror="this.remove()"></div>
+        <a href="assets/sertifikat/sertifikat-pkm.jpg" target="_blank" rel="noopener" class="cert tilt reveal">
+          <div class="cert-img"><img src="assets/sertifikat/sertifikat-pkm.jpg" alt="Sertifikat Gagasan Futuristik IMBELMAWA" loading="lazy" onerror="this.remove()"></div>
           <p>Gagasan Futuristik<span>IMBELMAWA, 2026</span></p>
         </a>
-        <a href="assets/sertifikat/sertifikat-bahasal.jpg" target="_blank" rel="noopener" class="cert">
-          <div class="cert-img"><img src="assets/sertifikat/sertifikat-bahasal.jpg" alt="Sertifikat Bahasa Turki Karabuk University" onerror="this.remove()"></div>
+        <a href="assets/sertifikat/sertifikat-bahasal.jpg" target="_blank" rel="noopener" class="cert tilt reveal">
+          <div class="cert-img"><img src="assets/sertifikat/sertifikat-bahasal.jpg" alt="Sertifikat Bahasa Turki Karabuk University" loading="lazy" onerror="this.remove()"></div>
           <p>Bahasa Turki<span>Karabuk University, 2021</span></p>
         </a>
-        <a href="assets/sertifikat/sertifikat-AI.png" target="_blank" rel="noopener" class="cert">
-          <div class="cert-img"><img src="assets/sertifikat/sertifikat-AI.png" alt="Sertifikat Chatbot Made Easy Universitas Muhammadiyah Jakarta" onerror="this.remove()"></div>
+        <a href="assets/sertifikat/sertifikat-AI.png" target="_blank" rel="noopener" class="cert tilt reveal">
+          <div class="cert-img"><img src="assets/sertifikat/sertifikat-AI.png" alt="Sertifikat Chatbot Made Easy Universitas Muhammadiyah Jakarta" loading="lazy" onerror="this.remove()"></div>
           <p>Chatbot Made Easy<span>Teknik Informatika UMJ, 2026</span></p>
+        </a>
+        <a href="assets/sertifikat/sertifikat-msib-diseminasi.png" target="_blank" rel="noopener" class="cert tilt reveal">
+          <div class="cert-img"><img src="assets/sertifikat/sertifikat-msib-diseminasi.png" alt="Sertifikat Sharing Session dan Sosialisasi Pembentukan Tim Diseminasi MSIB Batch 11" loading="lazy" onerror="this.remove()"></div>
+          <p>Sosialisasi Tim Diseminasi MSIB Batch 11<span>Teknik Informatika UMJ, 2026</span></p>
+        </a>
+        <a href="assets/sertifikat/sertifikat-msib-sosialisasi.png" target="_blank" rel="noopener" class="cert tilt reveal">
+          <div class="cert-img"><img src="assets/sertifikat/sertifikat-msib-sosialisasi.png" alt="Sertifikat Sosialisasi dan Sharing Session MSIB Batch 11" loading="lazy" onerror="this.remove()"></div>
+          <p>Sosialisasi &amp; Sharing Session MSIB Batch 11<span>Teknik Informatika UMJ, 2026</span></p>
+        </a>
+        <a href="assets/sertifikat/sertifikat-tahsin.png" target="_blank" rel="noopener" class="cert tilt reveal">
+          <div class="cert-img"><img src="assets/sertifikat/sertifikat-tahsin.png" alt="Sertifikat Program Tahsin Fakultas Teknik UMJ" loading="lazy" onerror="this.remove()"></div>
+          <p>Program Tahsin (Nilai 95)<span>UPP AIK FT UMJ, 2026</span></p>
+        </a>
+        <a href="assets/sertifikat/sertifikat-bam.png" target="_blank" rel="noopener" class="cert tilt reveal">
+          <div class="cert-img"><img src="assets/sertifikat/sertifikat-bam.png" alt="Sertifikat Baitul Arqam Mahasiswa Fakultas Teknik UMJ" loading="lazy" onerror="this.remove()"></div>
+          <p>Baitul Arqam Mahasiswa<span>Fakultas Teknik UMJ, 2026</span></p>
         </a>
       </div>
     </section>
 
     <section id="contact" class="section contact">
-      <h2>Mari berkolaborasi</h2>
-      <p>Punya proyek atau ingin berkenalan? Kirim pesan kapan saja.</p>
-      <div class="cta center">
+      <p class="idx">06</p>
+      <h2 class="big reveal">LET'S CONNECT</h2>
+      <p class="reveal">Punya proyek atau ingin berkenalan? Kirim pesan kapan saja.</p>
+      <div class="cta center reveal">
         <a href="https://wa.me/6282249819515" target="_blank" rel="noopener" class="btn primary">WhatsApp</a>
         <a href="mailto:adenniansyah@gmail.com" class="btn ghost">adenniansyah@gmail.com</a>
       </div>
@@ -150,10 +224,13 @@
         <a href="https://github.com/adenniansyah" target="_blank" rel="noopener">GitHub</a>
         <a href="https://instagram.com/kande123" target="_blank" rel="noopener">Instagram</a>
       </div>
+      <footer><p>© 2026 Arjuanda Denniansyah</p></footer>
     </section>
   </main>
 
-  <footer><p>© 2026 Arjuanda Denniansyah</p></footer>
-  <script src="script.js"></script>
+  <div class="frame" aria-hidden="true"></div>
+  <nav class="dots" id="dots" aria-label="Navigasi slide"></nav>
+  <p class="counter" aria-hidden="true"><b id="slide-no">01</b> / <span id="slide-total">07</span></p>
+  <script type="module" src="script.js"></script>
 </body>
 </html>
