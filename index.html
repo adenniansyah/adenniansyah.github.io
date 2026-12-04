@@ -35,9 +35,12 @@
       <div class="hero-grid">
         <div class="hero-text">
           <h2 class="name">Arjuanda<br>Denniansyah</h2>
+          <p class="headline">Junior Full-Stack Developer <span>|</span> Laravel, React &amp; MySQL</p>
+          <p class="open-badge"><i aria-hidden="true"></i>Open to Remote Work &amp; Freelance Projects</p>
           <p class="role">Mahasiswa Informatika yang membangun <span id="typed" class="typed"></span><span class="caret"></span></p>
           <div class="cta">
             <a href="#projects" class="btn primary">Lihat proyek</a>
+            <a href="assets/CV-Arjuanda-Denniansyah.pdf" download class="btn ghost">Download CV ↓</a>
             <a href="#contact" class="btn ghost">Hubungi saya</a>
           </div>
         </div>
@@ -98,26 +101,21 @@
     <section id="projects" class="section">
       <p class="idx">03</p>
       <h2 class="big reveal">PROJECTS</h2>
+      <h3 class="col-title proj-label">Proyek Pribadi <small>dikerjakan sendiri dari database sampai tampilan</small></h3>
       <div class="cards">
-        <article class="card tilt reveal">
-          <div class="thumb">
-            <img src="assets/projects/bookstore.jpg" alt="Tampilan aplikasi Book Store" onerror="this.remove()">
-            <span>&lt;BookStore /&gt;</span>
-          </div>
-          <div class="card-body">
-            <h3>Aplikasi Book Store</h3>
-            <p>Aplikasi toko buku dengan katalog dan pengelolaan data buku.</p>
-            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <div class="links">
-              <a href="https://github.com/adenniansyah/Projek_BNSP" target="_blank" rel="noopener">Lihat kode ↗</a>
-            </div>
-          </div>
-        </article>
         <article class="card tilt reveal">
           <div class="thumb"><span>&lt;TKAdinda /&gt;</span></div>
           <div class="card-body">
             <h3>Sistem Informasi TK Adinda</h3>
-            <p>Website sekolah dengan panel admin: profil &amp; visi-misi, berita, galeri, data guru dan siswa, serta pendaftaran siswa baru secara online.</p>
+            <p class="problem"><b>Masalah:</b> pendaftaran siswa baru dan info sekolah masih manual, dan orang tua harus menghubungi sekolah untuk tahu hasil pendaftaran.</p>
+            <ul class="feat">
+              <li>Pendaftaran online dengan nomor pendaftaran otomatis</li>
+              <li>Orang tua cek status sendiri dengan nomor pendaftaran + nomor HP, tanpa akun</li>
+              <li>Panel admin: guru, siswa, berita terjadwal, galeri, profil sekolah</li>
+              <li>Alur status pendaftar (baru → diproses → diterima/ditolak) dengan pesan untuk orang tua</li>
+              <li>Login admin dan form dibatasi percobaannya (rate limit)</li>
+            </ul>
+            <p class="my-role"><b>Peran saya:</b> seluruh proyek, dari desain database, backend Laravel, sampai UI bertema 3D.</p>
             <div class="tags"><span>Laravel 12</span><span>Blade</span><span>Tailwind</span><span>MySQL</span></div>
           </div>
         </article>
@@ -125,7 +123,14 @@
           <div class="thumb"><span>&lt;BookSales /&gt;</span></div>
           <div class="card-body">
             <h3>BookSales: Fullstack Toko Buku</h3>
-            <p>REST API dengan autentikasi JWT dan role admin/customer untuk buku, genre, penulis, dan transaksi, plus frontend React dengan dashboard admin &amp; user.</p>
+            <p class="problem"><b>Masalah:</b> toko buku butuh backend terpisah dari tampilan, supaya API yang sama bisa dipakai web maupun aplikasi lain.</p>
+            <ul class="feat">
+              <li>REST API Laravel dengan login JWT dan role admin/customer</li>
+              <li>Customer: katalog, keranjang, checkout, nomor pesanan otomatis</li>
+              <li>Admin: daftar transaksi, ubah status (Menunggu Pembayaran → Lunas → Dikirim → Selesai), hapus pesanan</li>
+              <li>Frontend React dengan route terproteksi sesuai role</li>
+            </ul>
+            <p class="my-role"><b>Peran saya:</b> merancang dan membuat API Laravel serta frontend React-nya.</p>
             <div class="tags"><span>Laravel</span><span>JWT</span><span>React</span><span>Vite</span><span>Axios</span></div>
             <div class="links">
               <a href="https://github.com/adenniansyah/booksales-api-laravel" target="_blank" rel="noopener">Kode API ↗</a>
@@ -134,10 +139,39 @@
           </div>
         </article>
         <article class="card tilt reveal">
+          <div class="thumb"><span>&lt;BookStore /&gt;</span></div>
+          <div class="card-body">
+            <h3>Book Store (Uji Kompetensi BNSP)</h3>
+            <p class="problem"><b>Masalah:</b> toko buku online lengkap, dari katalog sampai pembayaran, sebagai proyek uji kompetensi BNSP.</p>
+            <ul class="feat">
+              <li>Keranjang, checkout, riwayat pesanan</li>
+              <li>Bayar COD atau Midtrans; status Lunas terisi otomatis lewat webhook</li>
+              <li>Admin kelola buku, kategori, pesanan, dan balas pesan pengguna</li>
+            </ul>
+            <p class="my-role"><b>Peran saya:</b> seluruh proyek, termasuk integrasi pembayaran Midtrans.</p>
+            <div class="tags"><span>Laravel</span><span>Blade</span><span>MySQL</span><span>Midtrans</span></div>
+            <div class="links">
+              <a href="https://github.com/adenniansyah/Projek_BNSP" target="_blank" rel="noopener">Lihat kode ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <h3 class="col-title proj-label">Proyek Tim <small>dikerjakan bersama Kelompok 2</small></h3>
+      <div class="cards team">
+        <article class="card tilt reveal">
           <div class="thumb"><span>&lt;VESHub /&gt;</span></div>
           <div class="card-body">
             <h3>VESHub: API Komunitas Esports</h3>
-            <p>Backend REST API untuk komunitas esports kampus: berita, event &amp; turnamen, merchandise, pesanan, validasi pembayaran dan anggota (Admin/Member). Proyek tim.</p>
+            <p class="problem"><b>Masalah:</b> komunitas esports kampus mengelola anggota, event, merchandise, dan pembayaran secara manual.</p>
+            <p class="my-role"><b>Bagian yang saya kerjakan (backend developer):</b></p>
+            <ul class="feat">
+              <li>Seluruh backend Laravel: desain database 12 tabel, model, dan controller</li>
+              <li>30+ endpoint REST API untuk berita, event &amp; turnamen, merchandise, pesanan, pembayaran</li>
+              <li>Autentikasi Sanctum dan hak akses Admin/Member</li>
+              <li>Alur validasi anggota baru dan validasi pembayaran oleh admin</li>
+              <li>Dokumentasi API di README</li>
+            </ul>
+            <p class="note">Repositori dikelola anggota tim dan bersifat privat.</p>
             <div class="tags"><span>Laravel 12</span><span>Sanctum</span><span>REST API</span><span>MySQL</span><span>Postman</span></div>
           </div>
         </article>
@@ -219,6 +253,7 @@
       <div class="cta center reveal">
         <a href="https://wa.me/6282249819515" target="_blank" rel="noopener" class="btn primary">WhatsApp</a>
         <a href="mailto:adenniansyah@gmail.com" class="btn ghost">adenniansyah@gmail.com</a>
+        <a href="assets/CV-Arjuanda-Denniansyah.pdf" download class="btn ghost">Download CV ↓</a>
       </div>
       <div class="socials">
         <a href="https://github.com/adenniansyah" target="_blank" rel="noopener">GitHub</a>

@@ -194,3 +194,25 @@ main>section.active{background:radial-gradient(ellipse at 30% 20%,rgba(0,255,163
 .about{grid-template-columns:240px 1.1fr 1fr}
 .about-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:18px;border:1px solid var(--border);box-shadow:0 20px 50px rgba(0,0,0,.5),0 0 40px rgba(0,255,163,.12)}
 @media (max-width:860px){.about{grid-template-columns:1fr}.about-photo{width:min(200px,60vw);justify-self:center}}
+/* headline & status kerja */
+.headline{font-family:'DM Sans',sans-serif;font-weight:700;font-size:clamp(1rem,1.6vw,1.25rem);color:var(--text,#e8f5ef);margin:1.1rem 0 .7rem}
+.headline span{color:var(--accent);margin:0 .35rem}
+.open-badge{display:inline-flex;align-items:center;gap:.55rem;font-family:'DM Sans',sans-serif;font-size:.85rem;font-weight:500;color:var(--accent);padding:.4rem .9rem;border:1px solid rgba(0,255,163,.35);border-radius:999px;background:rgba(0,255,163,.06)}
+.open-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero .role{margin-top:1rem;min-height:0}
+/* proyek pribadi & tim */
+.proj-label{margin:.4rem 0 .9rem;display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap}
+.proj-label small{font-weight:400;font-size:.85rem;color:var(--muted)}
+.cards+.proj-label{margin-top:2rem}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(3,1fr)}}
+.cards .thumb{aspect-ratio:auto;height:64px}
+.card-body .problem,.card-body .my-role,.card-body .note{font-size:.82rem;line-height:1.5;color:var(--muted);margin:.5rem 0}
+.card-body b{color:var(--text,#e8f5ef)}
+.feat{margin:.4rem 0 .6rem 1.05rem;font-size:.8rem;line-height:1.5;color:var(--muted)}
+.feat li{margin:.2rem 0}
+.feat li::marker{color:var(--accent)}
+.card-body .note{font-style:italic;opacity:.8}
+.cards.team{grid-template-columns:1fr}
+@media(min-width:861px){.cards.team .card{flex-direction:row}.cards.team .thumb{height:auto;width:200px;flex:none}.cards.team .feat{columns:2;column-gap:2rem}}
+@media (prefers-reduced-motion:reduce){.open-badge i{animation:none}}
